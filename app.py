@@ -352,7 +352,7 @@ with tab3:
             x="Model", y="MAE",
             color="Model", color_discrete_map=MODEL_COLORS,
             text="MAE",
-            title="Mean Absolute Error — Full Test Set (2019–2024)",
+            title="Mean Absolute Error — Full Test Set (2020–2024)",
             category_orders={"Model": model_order},
         )
         fig_mae.update_traces(texttemplate="%{text:,.0f}", textposition="outside")
@@ -368,7 +368,7 @@ with tab3:
             x="Model", y="DA",
             color="Model", color_discrete_map=MODEL_COLORS,
             text="DA",
-            title="Directional Accuracy — Full Test Set (2019–2024)",
+            title="Directional Accuracy — Full Test Set (2020–2024)",
             category_orders={"Model": model_order},
         )
         fig_da.update_traces(texttemplate="%{text:.1f}%", textposition="outside")
